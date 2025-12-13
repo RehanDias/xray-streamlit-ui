@@ -1,0 +1,4 @@
+0 normal
+1 pneumonia
+2 tb
+3 kardiomegali
